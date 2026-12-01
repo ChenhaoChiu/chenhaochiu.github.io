@@ -12,7 +12,7 @@ This page features selected videos, demonstrations, and media materials related 
 ## Welcome to SBS Lab!
 
 <div style="text-align: center; margin: 30px 0;">
-  <iframe width="900" height="506"
+  <iframe width="600" height="400"
     src="https://www.youtube.com/embed/_pl_xdygb-Q"
     title="Featured Research Video"
     frameborder="0"
@@ -26,7 +26,7 @@ This page features selected videos, demonstrations, and media materials related 
 ## Ultrasound in Linguistics Workshop 2021 @NTU
 
 <div style="text-align: center; margin: 30px 0;">
-  <iframe width="800" height="450"
+  <iframe width="600" height="400"
     src="https://www.youtube.com/embed/FnNQKYPE8tM"
     title="Speech Science Demo"
     frameborder="0"
