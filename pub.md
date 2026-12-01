@@ -8,11 +8,11 @@ author_profile: true
 Here are my selected publications:
 
 <p style="text-indent: -2em; margin-left: 2em; margin-bottom: 12px; font-size: 10pt; line-height: 1.5;">
-Liu, Y.-D., <strong>Chiu, C.</strong>, Chan, T., Islam, J., and Gick, B. (submitted). Coordinating orofacial posture and speech movements: The role of anticipatory postural adjustments. <em>Journal of the Acoustical Society of America – Express Letters</em>.
+Liu, Y.-D., <strong>Chiu, C.</strong>, Chan, T., Islam, J., and Gick, B. (resubmitted). Coordinating orofacial posture and speech movements: The role of anticipatory postural adjustments. <em>Journal of the Acoustical Society of America – Express Letters</em>.
 </p>
 
 <p style="text-indent: -2em; margin-left: 2em; margin-bottom: 12px; font-size: 10pt; line-height: 1.5;">
-<strong>Chiu, C.</strong>, Huang, P.-H., and Huang, J. Z. (submitted). Multidimensional lip kinematics in Taiwan Mandarin high vowel production. <em>Speech Communication</em>.
+<strong>Chiu, C.</strong>, Huang, P.-H., and Huang, J. Z. (in revision). Multidimensional lip kinematics in Taiwan Mandarin high vowel production. <em>Speech Communication</em>.
 </p>
 
 <p style="text-indent: -2em; margin-left: 2em; margin-bottom: 12px; font-size: 10pt; line-height: 1.5;">
