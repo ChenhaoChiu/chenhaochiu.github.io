@@ -1,7 +1,7 @@
 # --- Academic Pages minimal config ---
 
 # IMPORTANT: use remote_theme, not theme
-remote_theme: academicpages/academicpages.github.io
+remote_theme: academicpages/academicpages.github.io@053bb4c1840158caf9e304cdbaa3750f4b2edc35
 
 title: Chenhao Chiu
 
